@@ -50,7 +50,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
   </div>
   <div class="paper-body">
     <div class="paper-title">Deictic Policy: Learning Closed-Loop Instruction Grounding from Human Gaze</div>
-    <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding</div>
+    <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
     <div class="paper-summary">Decouples language grounding from motor control by using human gaze to supervise a visual pointing interface, allowing short-horizon policies to generalize to longer, unseen multi-step instructions without eye tracking at test time.</div>
   </div>
@@ -64,7 +64,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
   </div>
   <div class="paper-body">
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
-    <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding</div>
+    <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
     <div class="paper-summary">Feeding a visual prompt into a robot policy does not mean the policy uses it. Through counterfactual tests in simulation and on a real arm, we investigate when fine-tuned policies ignore prompts, follow mask locations, or bind to object appearance, and show how training demonstration structure governs this behavior.</div>
   </div>
