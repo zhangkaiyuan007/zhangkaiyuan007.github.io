@@ -17,11 +17,11 @@ menu:
   <a class="profile-link" href="mailto:zhangkaiyuan288@gmail.com">zhangkaiyuan288@gmail.com</a>
 </div>
 
-I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Earlier in my undergraduate years, I led the vision group of the Helios RoboMaster team, building SLAM and navigation for our autonomous sentry robot. In summer 2026, I interned at Galbot as an Embodied Algorithm Ecosystem Engineer and began working on robot learning.
+I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Earlier in college, I led the vision group of the Helios RoboMaster team, building the SLAM and navigation stack for our autonomous sentry robot. In summer 2026, I interned at Galbot on their developer kit and G1 mapping module, and shifted my focus to robot manipulation.
 
-My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have studied a recurring gap in robot learning: conditioning a policy on instructions or visual cues does not guarantee the policy utilizes them, as higher benchmark scores often mask shortcut behavior. My work diagnoses how fine-tuned policies actually use conditioning signals, shows how training data shapes information utilization, and uses human data to build cleaner interfaces connecting high-level reasoning to motor control across multi-step tasks.
+My research starts from a simple question. When we feed visual prompts or language into a robot policy, does it really use them, or does it fall back on shortcuts? In my recent work, we study how demonstration pairing governs whether fine-tuned policies utilize visual prompts, hoping to bring more attention to how policies use their inputs instead of just adding method complexity. Extending this view to language, I work on making it a decisive input for robot actions by decoupling language grounding from action generation through a VLM visual pointing interface trained with human and operator gaze.
 
-Looking ahead, I am interested in designing interfaces that connect foundation-model reasoning and human signals to robot control, co-designing multi-sensory robot hardware and real-time interfaces tailored to foundation-model agents, and building interactive agents that continuously perceive and understand everyday human environments.
+Looking ahead, two questions excite me most in robot manipulation. First, building on our visual pointing interface for language, I want to explore whether richer human modalities such as force, touch, and motion can also be turned into simple, intuitive interfaces for force-controlled tasks. Second, when the controller is a streaming foundation model processing continuous video and audio at a few Hz, what should the robot's end-effector and low-level control look like? I want to explore adding compliant structures along with contact audio or tactile sensing that fits the model's native streams, paired with a fast local controller to handle contact safely between model updates. More broadly, I am also interested in interactive agents that continuously perceive and understand everyday human environments.
 
 ## Research Experience
 <div class="resume-item">
@@ -52,7 +52,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     <div class="paper-title">Deictic Policy: Learning Closed-Loop Instruction Grounding from Human Gaze</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Replaces raw text conditioning in control with a visual interface: a pretrained VLM tracks the active step and predicts a 2D target map, supervised by egocentric human gaze videos and robot demonstrations with operator gaze, allowing short-horizon policies to generalize to longer, unseen multi-step instructions without test-time gaze.</div>
+    <div class="paper-summary">Replaces raw text conditioning with a pretrained VLM that tracks the active step and predicts a 2D target map, decoupling language grounding from action generation. Supervised by egocentric human gaze videos and robot demonstrations with operator gaze, it lets short-horizon policies generalize to longer, unseen multi-step instructions without test-time gaze.</div>
   </div>
 </div>
 
@@ -66,7 +66,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Conditioning a robot policy on a visual prompt does not guarantee the policy utilizes it, and higher success rates often mask shortcut behavior. Through counterfactual tests in simulation and on a real arm, we show how training data governs whether policies ignore prompts, follow locations, or ground appearance, calling attention to verifying and shaping information utilization over stacking new methods.</div>
+    <div class="paper-summary">Conditioning a robot policy on a visual prompt does not guarantee the policy uses it, and higher success rates often mask shortcuts. Through counterfactual tests across four policy families and a real ARX X5 arm, we show how prompt-demonstration pairing determines whether policies ignore prompts, rely on location, or ground appearance, highlighting input utilization over adding method complexity.</div>
   </div>
 </div>
 
