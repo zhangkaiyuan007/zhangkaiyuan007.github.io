@@ -19,7 +19,7 @@ menu:
 
 I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Previously, I interned at Galbot and led the vision group of the Helios RoboMaster team.
 
-My research interests lie in robot learning, manipulation, and embodied AI. I care about building intelligent systems that perceive, reason, and act reliably in the physical world, spanning multimodal and human-data learning as well as interface and hardware co-design.
+My research interests lie in robot learning, manipulation, and embodied AI. I care about building intelligent systems that perceive, reason, and act reliably in the physical world.
 
 ## Research Experience
 <div class="resume-item">
