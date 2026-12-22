@@ -1,5 +1,6 @@
 # Pages placed under these sections will be shown on homepage and archive page.
 mainSections = ["post"]
+description  = "Kaiyuan Zhang, CS undergraduate at SWJTU and research intern at HKUST(GZ), working on robot learning and embodied AI."
 # Output page's full content in RSS.
 rssFullContent = true
 favicon        = "img/favicon.png"
@@ -19,7 +20,7 @@ SortBy              = "default"
 
 [sidebar]
     emoji    = "🤖"
-    # subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    subtitle = "Robot Learning & Embodied AI"
     avatar   = "img/sentry.png"
 
 [article]

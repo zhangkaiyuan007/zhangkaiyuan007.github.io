@@ -1,19 +1,60 @@
 /*
-    You can add your own custom styles here.
+    Custom styles for Kaiyuan Zhang's academic homepage
 */
 
+.home-profile .article-header {
+  padding-bottom: 0;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.2rem 0 1.6rem;
+}
+
+.article-content .profile-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  color: var(--card-text-color-main);
+  background: var(--card-background-selected);
+  border: 1px solid var(--card-separator-color);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.article-content .profile-link:hover {
+  opacity: 0.85;
+  text-decoration: none;
+}
+
+.article-content .profile-link--primary {
+  background: var(--accent-color);
+  color: var(--accent-color-text);
+  border-color: var(--accent-color);
+}
+
 .resume-item {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.35rem;
 }
 
 .resume-header,
 .resume-subheader {
   display: flex;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
 }
 
-.resume-header {}
+.resume-header > .resume-subheader {
+  white-space: nowrap;
+}
 
 .resume-title {
   display: inline-flex;
@@ -21,8 +62,31 @@
   gap: 8px;
 }
 
+.article-content .resume-title img {
+  margin: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
 .resume-subheader {
   color: var(--card-text-color-secondary);
+}
+
+.resume-detail {
+  color: var(--card-text-color-secondary);
+  margin-top: 0.35rem;
+  line-height: 1.6;
+}
+
+.article-content .resume-bullets {
+  margin: 0.45rem 0 0;
+  padding-left: 1.35rem;
+  color: var(--card-text-color-secondary);
+}
+
+.article-content .resume-bullets li {
+  margin: 0.25rem 0;
+  line-height: 1.6;
 }
 
 .award-row {
@@ -31,17 +95,23 @@
   grid-template-columns: 1fr auto auto;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.75rem;
 }
 
 .award-prize {
   color: #d4af37;
 }
 
+.paper-legend {
+  margin: -0.5rem 0 1.2rem;
+  font-size: 1.3rem;
+  color: var(--card-text-color-tertiary);
+}
+
 .paper {
   display: flex;
   gap: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.45rem;
   align-items: flex-start;
 }
 
@@ -50,16 +120,45 @@
 }
 
 .paper-title {
-  font-weight: 600;
+  font-weight: 700;
+  line-height: 1.45;
 }
 
 .paper-authors {
-  opacity: 0.65;
+  color: var(--card-text-color-secondary);
+  margin-top: 0.15rem;
+}
+
+.paper-authors strong {
+  color: var(--card-text-color-main);
 }
 
 .paper-desc {
-  opacity: 0.75;
-  margin: 0.1rem 0;
+  margin: 0.3rem 0 0.25rem;
+}
+
+.paper-venue {
+  font-style: italic;
+  color: var(--card-text-color-secondary);
+}
+
+.paper-venue--review {
+  font-style: normal;
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 6px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  background: var(--card-background-selected);
+  color: var(--card-text-color-secondary);
+  border: 1px solid var(--card-separator-color);
+}
+
+.paper-summary {
+  color: var(--card-text-color-secondary);
+  font-size: 1.45rem;
+  line-height: 1.55;
+  margin-top: 0.25rem;
 }
 
 .paper-links {
@@ -82,29 +181,19 @@
 
 .resume-entry {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 1rem;
 }
 
 .resume-entry-body {
   flex: 1;
   min-width: 0;
-
-  /* On narrow screens the date drops below the title instead of squeezing it. */
-  .resume-header {
-    flex-wrap: wrap;
-    row-gap: 0;
-  }
-
-  .resume-header > .resume-subheader {
-    white-space: nowrap;
-  }
 }
 
 .article-content .resume-logo {
   width: 48px;
   height: 48px;
   flex-shrink: 0;
-  margin: 0;
+  margin: 0.15rem 0 0;
   border-radius: 10px;
 }
