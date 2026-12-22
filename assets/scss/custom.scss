@@ -41,25 +41,49 @@
 }
 
 .resume-item {
-  margin-bottom: 1.35rem;
+  margin-bottom: 1.5rem;
 }
 
 .resume-header,
 .resume-subheader {
   display: flex;
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.3rem 1rem;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  gap: 0.35rem 1.2rem;
 }
 
-.resume-header > .resume-subheader {
+.resume-org {
+  font-size: 1.62rem;
+  font-weight: 700;
+  color: var(--card-text-color-main);
+  line-height: 1.4;
+}
+
+.resume-date,
+.resume-location {
+  font-size: 1.38rem;
+  color: var(--card-text-color-tertiary);
   white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.resume-subheader {
+  margin-top: 0.2rem;
+  font-size: 1.46rem;
+  color: var(--card-text-color-secondary);
+  line-height: 1.45;
+}
+
+.resume-role {
+  min-width: 0;
+  font-style: italic;
 }
 
 .resume-title {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.55rem;
 }
 
 .article-content .resume-title img {
@@ -68,25 +92,39 @@
   vertical-align: middle;
 }
 
-.resume-subheader {
-  color: var(--card-text-color-secondary);
+.article-content .resume-logo-inline {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  border: 1px solid var(--card-separator-color);
+  flex-shrink: 0;
 }
 
 .resume-detail {
   color: var(--card-text-color-secondary);
-  margin-top: 0.35rem;
+  font-size: 1.48rem;
+  margin-top: 0.45rem;
   line-height: 1.6;
 }
 
 .article-content .resume-bullets {
-  margin: 0.45rem 0 0;
-  padding-left: 1.35rem;
+  margin: 0.6rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 1.48rem;
   color: var(--card-text-color-secondary);
 }
 
 .article-content .resume-bullets li {
-  margin: 0.25rem 0;
-  line-height: 1.6;
+  margin: 0.35rem 0;
+  line-height: 1.62;
+}
+
+@media (max-width: 560px) {
+  .resume-header,
+  .resume-subheader {
+    flex-wrap: wrap;
+    gap: 0.15rem 0.8rem;
+  }
 }
 
 .award-row {
@@ -216,23 +254,4 @@
 .paper-link-sep {
   opacity: 0.4;
   margin: 0 0.3rem;
-}
-
-.resume-entry {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-}
-
-.resume-entry-body {
-  flex: 1;
-  min-width: 0;
-}
-
-.article-content .resume-logo {
-  width: 48px;
-  height: 48px;
-  flex-shrink: 0;
-  margin: 0.15rem 0 0;
-  border-radius: 10px;
 }

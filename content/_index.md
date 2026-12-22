@@ -24,12 +24,12 @@ My research interests lie in robot learning, manipulation, and embodied AI. I ca
 ## Research Experience
 <div class="resume-item">
   <div class="resume-header">
-    <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>
-    <span class="resume-subheader">Summer 2026 – Present</span>
+    <strong class="resume-org"><a href="https://pairslab.github.io/" target="_blank" rel="noopener">PAIRS Lab</a>, HKUST(GZ)</strong>
+    <span class="resume-date">Summer 2026 – Present</span>
   </div>
   <div class="resume-subheader">
-    <span>Research Intern, <a href="https://pairslab.github.io/" target="_blank" rel="noopener">PAIRS Lab</a>, advised by <a href="https://toytiny.github.io/" target="_blank" rel="noopener">Prof. Fangqiang Ding</a></span>
-    <span>Guangzhou, China</span>
+    <span class="resume-role">Research Intern, advised by <a href="https://toytiny.github.io/" target="_blank" rel="noopener">Prof. Fangqiang Ding</a></span>
+    <span class="resume-location">Guangzhou, China</span>
   </div>
   <ul class="resume-bullets">
     <li>Conduct research on instruction grounding, visual prompting, and learning from human data for robot manipulation, leading two first-author manuscripts currently under review.</li>
@@ -80,40 +80,40 @@ My research interests lie in robot learning, manipulation, and embodied AI. I ca
 </div>
 
 ## Industry Experience
-<div class="resume-item resume-entry">
-  <img class="resume-logo" src="/img/galbot.svg" alt="Galbot">
-  <div class="resume-entry-body">
-    <div class="resume-header">
-      <strong>Galbot</strong>
-      <span class="resume-subheader">Jun. – Sep. 2026</span>
-    </div>
-    <div class="resume-subheader">
-      <span>Embodied Algorithm Ecosystem Engineer Intern</span>
-      <span>Shenzhen, China</span>
-    </div>
-    <ul class="resume-bullets">
-      <li>Contributed to the Galbot developer kit and debugged issues in the mapping module on the Galbot G1 robot.</li>
-      <li>Built competition baseline implementations and task scenario packages (IOAI).</li>
-    </ul>
+<div class="resume-item">
+  <div class="resume-header">
+    <strong class="resume-org resume-title">
+      <img class="resume-logo-inline" src="/img/galbot.svg" alt="Galbot">
+      <span>Galbot</span>
+    </strong>
+    <span class="resume-date">Jun. – Sep. 2026</span>
   </div>
+  <div class="resume-subheader">
+    <span class="resume-role">Embodied Algorithm Ecosystem Engineer Intern</span>
+    <span class="resume-location">Shenzhen, China</span>
+  </div>
+  <ul class="resume-bullets">
+    <li>Contributed to the Galbot developer kit and debugged issues in the mapping module on the Galbot G1 robot.</li>
+    <li>Built competition baseline implementations and task scenario packages (IOAI).</li>
+  </ul>
 </div>
 
 ## Selected Projects
 <div class="resume-item">
   <div class="resume-header">
-    <strong class="resume-title">
+    <strong class="resume-org resume-title">
       <a href="https://github.com/zhangkaiyuan007/neupan_cpp" target="_blank" rel="noopener">neupan_cpp</a>
       <img src="https://img.shields.io/github/stars/zhangkaiyuan007/neupan_cpp" alt="stars">
     </strong>
-    <span class="resume-subheader">Jun. 2026</span>
+    <span class="resume-date">Jun. 2026</span>
   </div>
   <div class="resume-detail">Optimized C++ and ROS 2 implementation of NeuPAN with no PyTorch or cvxpy at runtime, reducing peak memory from 386 MB to 9 MB and planning time from 7.9 ms to 2.3 ms per frame on an Intel NUC.</div>
 </div>
 
 <div class="resume-item">
   <div class="resume-header">
-    <strong>helios_navi</strong>
-    <span class="resume-subheader">2024 – Present</span>
+    <strong class="resume-org">helios_navi</strong>
+    <span class="resume-date">2024 – Present</span>
   </div>
   <div class="resume-detail">Full ROS 2 navigation, mapping, decision-making, and software-in-the-loop simulation stack for the Helios RoboMaster autonomous sentry robot (vision group lead at Southwest Jiaotong University).</div>
 </div>
@@ -121,12 +121,12 @@ My research interests lie in robot learning, manipulation, and embodied AI. I ca
 ## Education
 <div class="resume-item">
   <div class="resume-header">
-    <strong>Southwest Jiaotong University</strong>
-    <span class="resume-subheader">2024 – 2028 (expected)</span>
+    <strong class="resume-org">Southwest Jiaotong University</strong>
+    <span class="resume-date">2024 – 2028 (expected)</span>
   </div>
   <div class="resume-subheader">
-    <span>B.Sc. in Computer Science</span>
-    <span>Chengdu, China</span>
+    <span class="resume-role">B.Sc. in Computer Science</span>
+    <span class="resume-location">Chengdu, China</span>
   </div>
 </div>
 
