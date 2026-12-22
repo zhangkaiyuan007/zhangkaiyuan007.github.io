@@ -19,9 +19,9 @@ menu:
 
 I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Earlier in my undergraduate years, I led the vision group of the Helios RoboMaster team, building SLAM and navigation for our autonomous sentry robot. In summer 2026, I interned at Galbot as an Embodied Algorithm Ecosystem Engineer and began working on robot learning.
 
-My research focuses on how foundation models perceive, reason about, and act in the physical world in closed loop. Currently, I study when robot policies actually follow conditioning signals and how egocentric human video, gaze, and narration can supervise closed-loop VLM-to-motor interfaces without eye tracking at test time.
+My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have focused on a recurring gap in robot learning: policies often appear accurate on benchmarks while ignoring their instructions or visual cues in favor of scene shortcuts. My work diagnoses when fine-tuned policies actually follow these cues, shows how training data shapes what they rely on, and uses human data to build cleaner interfaces that ground language to action across multi-step tasks.
 
-Looking ahead, I am interested in scaling closed-loop human-data interfaces to real-world robot manipulation, co-designing physical reflexes and contact event memory when foundation models reason more slowly than physical interaction, and enabling language models to continuously understand real-world environments.
+Looking ahead, I am interested in designing better interfaces for grounding language to action in real-world manipulation, bridging slow foundation-model reasoning with fast physical interaction through local reflexes and contact memory, and enabling language models to continuously understand real-world environments.
 
 ## Research Experience
 <div class="resume-item">
@@ -34,8 +34,8 @@ Looking ahead, I am interested in scaling closed-loop human-data interfaces to r
     <span>Guangzhou, China</span>
   </div>
   <ul class="resume-bullets">
-    <li>Studied how fine-tuned robot policies use visual prompts via counterfactual evaluation in LIBERO-Object, RoboTwin 2.0, and on a real ARX X5 arm.</li>
-    <li>Built a gaze-supervised, closed-loop VLM-to-motor interface pretrained on egocentric human videos (HD-EPIC) for multi-step instruction following.</li>
+    <li>Conduct research on instruction grounding, visual prompting, and learning from human data for robot manipulation, leading two first-author manuscripts currently under review.</li>
+    <li>Built <strong>pico-tele</strong>, a 100 Hz PICO 4 Pro VR teleoperation and data-collection system for bimanual ARX X5 arms, with decoupled multi-camera MCAP recording, automated episode health checks, and task-level export to LeRobot.</li>
   </ul>
 </div>
 
@@ -47,7 +47,7 @@ Looking ahead, I am interested in scaling closed-loop human-data interfaces to r
     <div class="paper-title">Deictic Policy: Learning Closed-Loop Instruction Grounding from Human Gaze</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding</div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Pretrains a VLM pointer and 2D grounding head on narrated human-gaze videos so a text-free controller generalizes from 1–4 step demonstrations to unseen 12-step plans without eye tracking at test time.</div>
+    <div class="paper-summary">Decouples language grounding from motor control by using human gaze to supervise a visual pointing interface, allowing short-horizon policies to generalize to longer, unseen multi-step instructions without eye tracking at test time.</div>
   </div>
 </div>
 
@@ -56,7 +56,7 @@ Looking ahead, I am interested in scaling closed-loop human-data interfaces to r
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding</div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Introduces counterfactual prompt evaluation across four policy families in simulation and on a real ARX X5 arm, showing that training demonstrations shape whether a policy ignores visual prompts, follows position, or grounds appearance.</div>
+    <div class="paper-summary">Shows through counterfactual tests in simulation and on a real arm that training demonstrations, rather than prompt format or policy architecture, decide whether a policy ignores a visual prompt, follows its position, or grounds object appearance.</div>
   </div>
 </div>
 
@@ -80,7 +80,10 @@ Looking ahead, I am interested in scaling closed-loop human-data interfaces to r
       <span>Embodied Algorithm Ecosystem Engineer Intern</span>
       <span>Shenzhen, China</span>
     </div>
-    <div class="resume-detail">Built the IOAI competition baseline, collected real-robot demonstrations, and fine-tuned &pi;<sub>0.5</sub>.</div>
+    <ul class="resume-bullets">
+      <li>Contributed to the Galbot developer kit and debugged issues in the mapping module on the Galbot G1 robot.</li>
+      <li>Built competition baseline demos and task scenario packages (including IOAI), collected real-robot demonstrations, and fine-tuned &pi;<sub>0.5</sub>.</li>
+    </ul>
   </div>
 </div>
 
@@ -101,7 +104,7 @@ Looking ahead, I am interested in scaling closed-loop human-data interfaces to r
     <strong>Helios RoboMaster Team</strong>
     <span class="resume-subheader">2024 – Present</span>
   </div>
-  <div class="resume-detail">Vision group lead at Southwest Jiaotong University; integrated SLAM, motion planning, and decision-making on the team's autonomous sentry robot.</div>
+  <div class="resume-detail">Led the vision group at Southwest Jiaotong University, integrating SLAM, motion planning, and decision-making on the team's autonomous sentry robot.</div>
 </div>
 
 ## Education
