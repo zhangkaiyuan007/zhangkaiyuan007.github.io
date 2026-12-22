@@ -43,6 +43,11 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
 <p class="paper-legend"><sup>*</sup> Equal contribution &nbsp;&middot;&nbsp; <sup>&dagger;</sup> Corresponding author</p>
 
 <div class="paper">
+  <div class="paper-media">
+    <video autoplay loop muted playsinline preload="metadata" poster="/media/teaser_deictic.jpg">
+      <source src="/media/teaser_deictic.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="paper-body">
     <div class="paper-title">Deictic Policy: Learning Closed-Loop Instruction Grounding from Human Gaze</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding</div>
@@ -52,6 +57,11 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
 </div>
 
 <div class="paper">
+  <div class="paper-media">
+    <video autoplay loop muted playsinline preload="metadata" poster="/media/teaser_prompts.jpg">
+      <source src="/media/teaser_prompts.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="paper-body">
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding</div>
@@ -61,6 +71,9 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
 </div>
 
 <div class="paper">
+  <div class="paper-media paper-media--light">
+    <img src="/media/teaser_globecom.png" alt="Stateful agentic workflow mapping overview" loading="lazy">
+  </div>
   <div class="paper-body">
     <div class="paper-title">Cost-Efficient Mapping of Stateful Agentic AI Workflows in AI-Tool-Enabled Networks</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong>, Danyang Zheng<sup>&dagger;</sup>, Chao Wang, Chengzong Peng, Xiaojun Cao, Fei Teng</div>
