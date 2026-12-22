@@ -19,9 +19,9 @@ menu:
 
 I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Earlier in my undergraduate years, I led the vision group of the Helios RoboMaster team, building SLAM and navigation for our autonomous sentry robot. In summer 2026, I interned at Galbot as an Embodied Algorithm Ecosystem Engineer and began working on robot learning.
 
-My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have focused on a recurring gap in robot learning: policies often appear accurate on benchmarks while ignoring their instructions or visual cues in favor of scene shortcuts. My work diagnoses when fine-tuned policies actually follow these cues, shows how training data shapes what they rely on, and uses human data to build cleaner interfaces that ground language to action across multi-step tasks.
+My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have studied a recurring gap in robot learning: feeding instructions or visual cues into a policy does not mean the policy actually uses them, as policies often fall back on scene shortcuts instead. My work diagnoses when fine-tuned policies follow conditioning signals, shows how training data shapes what they utilize, and uses human data to build clearer interfaces connecting high-level reasoning to motor control across multi-step tasks.
 
-Looking ahead, I am interested in designing better interfaces for grounding language to action in real-world manipulation, bridging slow foundation-model reasoning with fast physical interaction through local reflexes and contact memory, and enabling language models to continuously understand real-world environments.
+Looking ahead, I am interested in designing interfaces that connect foundation-model reasoning and human signals to robot control, co-designing multi-sensory robot hardware and real-time interfaces tailored to foundation-model agents, and building interactive agents that continuously perceive and understand everyday human environments.
 
 ## Research Experience
 <div class="resume-item">
@@ -56,7 +56,7 @@ Looking ahead, I am interested in designing better interfaces for grounding lang
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding</div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Shows through counterfactual tests in simulation and on a real arm that training demonstrations, rather than prompt format or policy architecture, decide whether a policy ignores a visual prompt, follows its position, or grounds object appearance.</div>
+    <div class="paper-summary">Feeding a visual prompt into a robot policy does not mean the policy uses it. Through counterfactual tests in simulation and on a real arm, we investigate when fine-tuned policies ignore prompts, follow mask locations, or bind to object appearance, and show how training demonstration structure governs this behavior.</div>
   </div>
 </div>
 
