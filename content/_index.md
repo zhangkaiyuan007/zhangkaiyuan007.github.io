@@ -95,7 +95,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     </div>
     <ul class="resume-bullets">
       <li>Contributed to the Galbot developer kit and debugged issues in the mapping module on the Galbot G1 robot.</li>
-      <li>Built competition baseline demos and task scenario packages (including IOAI).</li>
+      <li>Built competition baseline implementations and task scenario packages (IOAI).</li>
     </ul>
   </div>
 </div>
