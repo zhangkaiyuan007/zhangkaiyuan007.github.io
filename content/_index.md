@@ -19,7 +19,7 @@ menu:
 
 I am a junior Computer Science undergraduate at Southwest Jiaotong University and a research intern in the [PAIRS Lab](https://pairslab.github.io/) at HKUST(GZ), advised by [Prof. Fangqiang Ding](https://toytiny.github.io/). Earlier in my undergraduate years, I led the vision group of the Helios RoboMaster team, building SLAM and navigation for our autonomous sentry robot. In summer 2026, I interned at Galbot as an Embodied Algorithm Ecosystem Engineer and began working on robot learning.
 
-My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have studied a recurring gap in robot learning: feeding instructions or visual cues into a policy does not mean the policy actually uses them, as policies often fall back on scene shortcuts instead. My work diagnoses when fine-tuned policies follow conditioning signals, shows how training data shapes what they utilize, and uses human data to build clearer interfaces connecting high-level reasoning to motor control across multi-step tasks.
+My research focuses on how foundation models perceive, reason about, and act in the physical world. So far, I have studied a recurring gap in robot learning: conditioning a policy on instructions or visual cues does not guarantee the policy utilizes them, as higher benchmark scores often mask shortcut behavior. My work diagnoses how fine-tuned policies actually use conditioning signals, shows how training data shapes information utilization, and uses human data to build cleaner interfaces connecting high-level reasoning to motor control across multi-step tasks.
 
 Looking ahead, I am interested in designing interfaces that connect foundation-model reasoning and human signals to robot control, co-designing multi-sensory robot hardware and real-time interfaces tailored to foundation-model agents, and building interactive agents that continuously perceive and understand everyday human environments.
 
@@ -35,7 +35,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
   </div>
   <ul class="resume-bullets">
     <li>Conduct research on instruction grounding, visual prompting, and learning from human data for robot manipulation, leading two first-author manuscripts currently under review.</li>
-    <li>Built <strong>pico-tele</strong>, a 100 Hz PICO 4 Pro VR teleoperation and data-collection system for bimanual ARX X5 arms, with decoupled multi-camera MCAP recording, automated episode health checks, and task-level export to LeRobot.</li>
+    <li>Built the lab's 100 Hz PICO 4 Pro VR teleoperation and data-collection system (<strong>pico-tele</strong>) for bimanual ARX X5 arms, with decoupled multi-camera recording, automated episode quality checks, and direct export to LeRobot.</li>
   </ul>
 </div>
 
@@ -52,7 +52,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     <div class="paper-title">Deictic Policy: Learning Closed-Loop Instruction Grounding from Human Gaze</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yinuo Chen<sup>*</sup>, Yu Han, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Decouples language grounding from motor control by using human gaze to supervise a visual pointing interface, allowing short-horizon policies to generalize to longer, unseen multi-step instructions without eye tracking at test time.</div>
+    <div class="paper-summary">Replaces raw text conditioning in control with a visual interface: a pretrained VLM tracks the active step and predicts a 2D target map, supervised by egocentric human gaze videos and robot demonstrations with operator gaze, allowing short-horizon policies to generalize to longer, unseen multi-step instructions without test-time gaze.</div>
   </div>
 </div>
 
