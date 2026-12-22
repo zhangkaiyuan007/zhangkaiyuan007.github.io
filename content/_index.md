@@ -82,7 +82,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     </div>
     <ul class="resume-bullets">
       <li>Contributed to the Galbot developer kit and debugged issues in the mapping module on the Galbot G1 robot.</li>
-      <li>Built competition baseline demos and task scenario packages (including IOAI), collected real-robot demonstrations, and fine-tuned &pi;<sub>0.5</sub>.</li>
+      <li>Built competition baseline demos and task scenario packages (including IOAI).</li>
     </ul>
   </div>
 </div>
@@ -101,10 +101,10 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
 
 <div class="resume-item">
   <div class="resume-header">
-    <strong>Helios RoboMaster Team</strong>
+    <strong>helios_navi</strong>
     <span class="resume-subheader">2024 – Present</span>
   </div>
-  <div class="resume-detail">Led the vision group at Southwest Jiaotong University, integrating SLAM, motion planning, and decision-making on the team's autonomous sentry robot.</div>
+  <div class="resume-detail">Full ROS 2 navigation, mapping, decision-making, and software-in-the-loop simulation stack for the Helios RoboMaster autonomous sentry robot (vision group lead at Southwest Jiaotong University).</div>
 </div>
 
 ## Education
