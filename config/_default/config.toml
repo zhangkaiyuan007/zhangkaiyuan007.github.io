@@ -1,6 +1,6 @@
 # Change baseurl before deploy
 baseurl      = "https://zhangkaiyuan007.github.io/"
-languageCode = "en-us"
+locale       = "en-us"
 title        = "Kaiyuan Zhang"
 
 # Theme i18n support
