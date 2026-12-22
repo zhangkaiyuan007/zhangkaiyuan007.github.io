@@ -66,7 +66,7 @@ Looking ahead, I am interested in designing interfaces that connect foundation-m
     <div class="paper-title">Making Visual Prompts Matter: Exploring Their Use in Robot Policy Fine-Tuning</div>
     <div class="paper-authors"><strong>Kaiyuan Zhang</strong><sup>*</sup>, Yu Han<sup>*</sup>, Yinuo Chen, Gen Li, Fangqiang Ding<sup>&dagger;</sup></div>
     <div class="paper-desc"><span class="paper-venue paper-venue--review">Under Review</span></div>
-    <div class="paper-summary">Feeding a visual prompt into a robot policy does not mean the policy uses it. Through counterfactual tests in simulation and on a real arm, we investigate when fine-tuned policies ignore prompts, follow mask locations, or bind to object appearance, and show how training demonstration structure governs this behavior.</div>
+    <div class="paper-summary">Conditioning a robot policy on a visual prompt does not guarantee the policy utilizes it, and higher success rates often mask shortcut behavior. Through counterfactual tests in simulation and on a real arm, we show how training data governs whether policies ignore prompts, follow locations, or ground appearance, calling attention to verifying and shaping information utilization over stacking new methods.</div>
   </div>
 </div>
 
